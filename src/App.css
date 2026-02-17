@@ -1,0 +1,15 @@
+.app {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.main-content {
+  padding: var(--spacing-lg);
+  animation: fadeIn 0.6s ease;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: var(--spacing-sm);
+  }
+}
